@@ -5,17 +5,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     
-<!-- Fonts -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <!-- Bootstrap & Icons -->
-<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
-<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
-<link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.min.css" rel="stylesheet">
-<link href="./header.css" rel="stylesheet"/>
-<link href="./footer.css" rel="stylesheet"/>
+<link href="./assets/css/bootstrap.min.css" rel="stylesheet">
+<link href="./assets/css/bootstrap-icons.min.css" rel="stylesheet">
+<style>
+    @font-face {
+  font-family: "bootstrap-icons";
+  src: url("./assets/bootstrap-icons/fonts/bootstrap-icons.woff2") format("woff2"),
+       url("./assets/bootstrap-icons/fonts/bootstrap-icons.woff") format("woff");
+}
+</style>
+<!-- <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.min.css" rel="stylesheet"> -->
+<link href="./assets/css/header.css" rel="stylesheet"/>
+<link href="./assets/css/footer.css" rel="stylesheet"/>
+<link href="./assets/aos-master/dist/aos.css" rel="stylesheet">
 </head>
 <body>
     
@@ -45,8 +49,8 @@
     <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Menu">
       <i class="bi bi-list fs-2"></i>
     </button>
-    <div class="collapse navbar-collapse" id="navMenu">
-      <ul class="navbar-nav mx-auto align-items-lg-center">
+    <div class="collapse navbar-collapse text-center text-lg-start" id="navMenu">
+      <ul class="navbar-nav mx-auto align-items-lg-center text-center text-lg-start">
         <li class="nav-item"><a class="nav-link active" href="./index.html">Home</a></li>
         <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
         <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
@@ -56,18 +60,24 @@
         <li class="nav-item"><a class="nav-link" href="./portfolio/our-portfolio.html">Portfolio</a></li>
         <li class="nav-item"><a class="nav-link" href="#blog">Blog</a></li>
       </ul>
-      <a class="btn btn-primary-brand mt-2 mt-lg-0" href="#contact">Get A Quote</a>
+      <a class="btn btn-primary-brand mt-2 mt-lg-0 " href="#contact">Get A Quote</a>
     </div>
   </div>
 </nav>
 
-<div style="height: 150vh;">
 
 
-  
 
 
+
+<div style="height: 150vh;" class="d-flex align-items-center justify-content-center">
+<p>content body</p>
 </div>
+
+
+
+
+
 
 
 
@@ -78,7 +88,15 @@
       <div class="col-lg-4">
         <div class="navbar-brand d-inline-block mb-3" style="color:#fff !important;">Tech<span>Tapasvi</span></div>
         <p>Delivering conversion-focused web design, growth marketing, workflow automation and digital education — Pan India.</p>
+      <div class="footer-social">
+        <a href="https://wa.me/919971103293" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+      <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+      <a href="#" aria-label="X"><i class="bi bi-twitter-x"></i></a>
+      <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+      <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
       </div>
+      </div>
+      
       <div class="col-lg-2 col-6">
         <h6>Solutions</h6>
         <ul class="list-unstyled">
@@ -123,7 +141,44 @@
   </div>
 </footer>
 
+<!-- ================= FLOATING BUTTONS ================= -->
+<a href="https://wa.me/919971103293" class="floating-wa" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="bi bi-whatsapp"></i></a>
+<button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
 
+
+<!-- ================= LEAD POPUP ================= -->
+<div class="lead-popup" id="leadPopup" role="dialog" aria-modal="true" aria-labelledby="leadTitle" aria-hidden="true">
+  <div class="lead-popup-card">
+    <div class="lead-popup-visual d-none d-md-block"></div>
+    <div class="lead-popup-body">
+      <button type="button" class="lead-popup-close" id="leadClose" aria-label="Close">&times;</button>
+      <div id="leadFormWrap">
+        <p class="mono mb-2" style="color:var(--amber-deep);">Free consultation</p>
+        <h4 id="leadTitle" class="mb-2">Get a free strategy consultation</h4>
+        <p class="text-secondary mb-3" style="font-size:.93rem;">Tell us about your project — we'll get back within one business day.</p>
+        <form id="leadForm" data-form-name="Popup Lead Form">
+          <div class="mb-3"><input type="text" name="name" class="form-control" placeholder="Full Name" required></div>
+          <div class="mb-2"><input type="email" name="email" class="form-control" placeholder="Email"></div>
+          <div class="text-center mono mb-2" style="font-size:.72rem;">— enter email or phone (either one) —</div>
+          <div class="mb-3"><input type="tel" name="phone" class="form-control" placeholder="Phone / WhatsApp Number" pattern="[0-9+\s\-\(\)]{7,18}" title="Digits, spaces, + ( ) - only"></div>
+          <p class="form-error" role="alert"></p>
+          <button type="submit" class="btn btn-primary-brand w-100">Request Free Consultation →</button>
+        </form>
+      </div>
+      <div id="leadThanks" style="display:none;text-align:center;padding:2rem 0;">
+        <h4 class="mb-2">Thank you!</h4>
+        <p class="text-secondary mb-0">We've received your details and will contact you shortly.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+<script src="./assets/js/bootstrap.bundle.min.js"></script>
+<script src="./assets/aos-master/dist/aos.js"></script>
+<script src="./assets/js/aos.js"></script>
+<script src="./assets/js/lead_form.js"></script>
 
 </body>
 </html>
