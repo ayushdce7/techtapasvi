@@ -1,0 +1,79 @@
+:root {
+  --bs-primary: #22396f;
+  --bs-primary-rgb: 34, 57, 111;
+  --bs-dark: #010736;
+  --bs-dark-rgb: 1, 7, 54;
+  --bs-light: #fbf6e6;
+  --bs-light-rgb: 251, 246, 230;
+  --cream: #fcf1d0;
+  --bs-link-color: #22396f;
+  --bs-link-hover-color: #010736;
+  --bs-body-color: #010736;
+  --bs-body-bg: #fff;
+}
+.btn-primary {
+  --bs-btn-bg: #22396f;
+  --bs-btn-border-color: #22396f;
+  --bs-btn-hover-bg: #010736;
+  --bs-btn-hover-border-color: #010736;
+  --bs-btn-active-bg: #010736;
+  --bs-btn-color: #fcf1d0;
+  --bs-btn-hover-color: #fcf1d0;
+  --bs-btn-active-color: #fcf1d0;
+}
+.btn-cream {
+  --bs-btn-bg: #fcf1d0;
+  --bs-btn-border-color: #fcf1d0;
+  --bs-btn-color: #010736;
+  --bs-btn-hover-bg: #fff;
+  --bs-btn-hover-border-color: #fff;
+  --bs-btn-hover-color: #010736;
+  --bs-btn-active-bg: #fff;
+  --bs-btn-active-color: #010736;
+}
+.btn-outline-cream {
+  --bs-btn-color: #fcf1d0;
+  --bs-btn-border-color: rgba(252, 241, 208, 0.5);
+  --bs-btn-hover-bg: #fcf1d0;
+  --bs-btn-hover-color: #010736;
+  --bs-btn-hover-border-color: #fcf1d0;
+  --bs-btn-active-bg: #fcf1d0;
+  --bs-btn-active-color: #010736;
+}
+.nav-pills {
+  --bs-nav-pills-link-active-bg: #22396f;
+  --bs-nav-link-color: #22396f;
+  --bs-nav-link-hover-color: #010736;
+}
+.text-cream {
+  color: var(--cream) !important;
+}
+.bg-cream {
+  background: var(--cream) !important;
+}
+.g0 {
+  background: linear-gradient(135deg, #010736, #22396f);
+}
+.g1 {
+  background: linear-gradient(135deg, #0d1c42, #3a559b);
+}
+.g2 {
+  background: linear-gradient(135deg, #22396f, #010736);
+}
+.g3 {
+  background: linear-gradient(135deg, #fcf1d0, #e8d79c);
+}
+.hover-lift {
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+.hover-lift:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 1rem 2rem rgba(1, 7, 54, 0.18) !important;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+section[id] {
+  scroll-margin-top: 72px;
+}
