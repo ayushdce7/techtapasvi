@@ -16,7 +16,7 @@ popup.addEventListener('click', e => { if (e.target === popup) closePopup(); });
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closePopup(); });
 
 // 1) on page load
-setTimeout(openPopup, 1000);
+// setTimeout(openPopup, 1000);
 
 // 2) on closing the page
 function triggerExit(){
